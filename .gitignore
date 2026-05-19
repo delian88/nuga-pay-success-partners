@@ -1,0 +1,24 @@
+# Ignore configuration file containing database passwords
+wp-config.php
+
+# Ignore large log files
+*.log
+debug.log
+wp-content/debug.log
+error_log
+shop/error_log
+
+# Ignore media uploads which contain massive video files
+wp-content/uploads/
+
+# Ignore our temporary diagnostic scripts
+check-images.php
+dump-head.php
+clear-cache.php
+emergency-login.php
+fix-htaccess.php
+debug_*.txt
+
+# Ignore OS generated files
+.DS_Store
+Thumbs.db

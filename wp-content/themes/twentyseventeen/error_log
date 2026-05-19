@@ -1,0 +1,45 @@
+[18-Nov-2020 19:18:58 America/New_York] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home/nugabest/public_html/wp-content/themes/twentyseventeen/404.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/nugabest/public_html/wp-content/themes/twentyseventeen/404.php on line 13
+[03-Dec-2020 14:55:28 America/New_York] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home/nugabest/public_html/wp-content/themes/twentyseventeen/404.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/nugabest/public_html/wp-content/themes/twentyseventeen/404.php on line 13
+[04-Dec-2020 01:39:04 America/New_York] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home/nugabest/public_html/wp-content/themes/twentyseventeen/404.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/nugabest/public_html/wp-content/themes/twentyseventeen/404.php on line 13
+[26-Dec-2020 00:40:28 America/New_York] PHP Fatal error:  Uncaught Error: Call to undefined function get_template_part() in /home/nugabest/public_html/wp-content/themes/twentyseventeen/footer.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/nugabest/public_html/wp-content/themes/twentyseventeen/footer.php on line 22
+[28-Dec-2020 09:26:55 America/New_York] PHP Fatal error:  Uncaught Error: Call to undefined function get_template_part() in /home/nugabest/public_html/wp-content/themes/twentyseventeen/footer.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/nugabest/public_html/wp-content/themes/twentyseventeen/footer.php on line 22
+[29-Dec-2020 16:32:26 America/New_York] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home/nugabest/public_html/wp-content/themes/twentyseventeen/404.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/nugabest/public_html/wp-content/themes/twentyseventeen/404.php on line 13
+[30-Dec-2020 02:49:33 America/New_York] PHP Notice:  Undefined index: wp_version in /home/nugabest/public_html/wp-content/themes/twentyseventeen/functions.php on line 15
+[30-Dec-2020 02:49:33 America/New_York] PHP Fatal error:  Uncaught Error: Call to undefined function get_template_directory() in /home/nugabest/public_html/wp-content/themes/twentyseventeen/functions.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/nugabest/public_html/wp-content/themes/twentyseventeen/functions.php on line 16
+[07-Jan-2021 00:30:17 America/New_York] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home/nugabest/public_html/wp-content/themes/twentyseventeen/index.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/nugabest/public_html/wp-content/themes/twentyseventeen/index.php on line 18
+[03-Mar-2021 00:36:57 America/New_York] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home/nugabest/public_html/wp-content/themes/twentyseventeen/404.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/nugabest/public_html/wp-content/themes/twentyseventeen/404.php on line 13
+[03-Mar-2021 04:51:33 America/New_York] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home/nugabest/public_html/wp-content/themes/twentyseventeen/404.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/nugabest/public_html/wp-content/themes/twentyseventeen/404.php on line 13
+[11-May-2021 16:22:58 America/New_York] PHP Fatal error:  Uncaught Error: Call to undefined function get_header() in /home/nugabest/public_html/wp-content/themes/twentyseventeen/404.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/nugabest/public_html/wp-content/themes/twentyseventeen/404.php on line 13
